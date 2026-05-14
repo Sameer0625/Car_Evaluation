@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Evaluation</title>
+</head>
+<body>
+    <h2>Car Evaluation Form</h2>
+
+    <form action="/predict" method="POST">
+
+        <label>Buying:</label>
+        <select name="buying" required>
+            <option value="vhigh">Very High</option>
+            <option value="high">High</option>
+            <option value="med">Medium</option>
+            <option value="low">Low</option>
+        </select>
+        <br><br>
+
+        <label>Maintenance:</label>
+        <select name="maint" required>
+            <option value="vhigh">Very High</option>
+            <option value="high">High</option>
+            <option value="med">Medium</option>
+            <option value="low">Low</option>
+        </select>
+        <br><br>
+
+        <label>Doors:</label>
+        <select name="doors" required>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5more">5 or More</option>
+        </select>
+        <br><br>
+
+        <label>Persons:</label>
+        <select name="persons" required>
+            <option value="2">2</option>
+            <option value="4">4</option>
+            <option value="more">More</option>
+        </select>
+        <br><br>
+
+        <label>Luggage Boot:</label>
+        <select name="lug_boot" required>
+            <option value="small">Small</option>
+            <option value="med">Medium</option>
+            <option value="big">Big</option>
+        </select>
+        <br><br>
+
+        <label>Safety:</label>
+        <select name="safety" required>
+            <option value="low">Low</option>
+            <option value="med">Medium</option>
+            <option value="high">High</option>
+        </select>
+        <br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+
+</body>
+</html>
